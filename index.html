@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Alérgenos · Running Kitchen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap">
+<style>
+  :root { --ink:#2b2118; --muted:#5c5047; --accent:#9a4a1f; --line:#d9ccb8; --bg:#faf6ee; --tint:#f3ebdc; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:'Jost',system-ui,sans-serif; -webkit-text-size-adjust:100%; }
+  main { max-width:760px; margin:0 auto; padding:48px 24px 40px; }
+  header { text-align:center; }
+  .kicker { font-size:12px; letter-spacing:.3em; text-transform:uppercase; color:var(--accent); font-weight:500; }
+  h1 { margin:10px 0 0; font-family:'Cormorant Garamond',serif; font-weight:600; font-size:clamp(48px,12vw,68px); line-height:1; }
+  .rule { width:64px; height:1px; background:var(--accent); margin:18px auto 14px; }
+  .lead { margin:0 auto; max-width:34em; font-family:'Cormorant Garamond',serif; font-style:italic; font-size:clamp(18px,4.6vw,21px); line-height:1.35; color:var(--muted); }
+  ol { list-style:none; margin:32px 0 0; padding:0; border-bottom:1px solid var(--line); }
+  li { display:grid; grid-template-columns:36px 1fr; column-gap:14px; padding:16px 0; border-top:1px solid var(--line); }
+  .num { font-family:'Cormorant Garamond',serif; font-size:30px; line-height:1; color:var(--accent); font-weight:500; }
+  .name { font-size:17px; font-weight:600; letter-spacing:.02em; }
+  .sub { font-size:12.5px; color:var(--muted); }
+  .where { margin-top:4px; font-size:14.5px; line-height:1.45; }
+  @media (min-width:640px) {
+    li { grid-template-columns:40px 220px 1fr; column-gap:16px; align-items:baseline; padding:15px 0; }
+    .where { margin-top:0; }
+  }
+  .note { margin-top:18px; padding:14px 18px; border:1px solid var(--line); font-size:14px; line-height:1.5; }
+  .note.tint { background:var(--tint); }
+  .note strong { color:var(--accent); font-weight:600; }
+  footer { margin-top:28px; padding-top:16px; border-top:1px solid var(--ink); font-size:13px; line-height:1.55; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="kicker">Running Kitchen · Crepes &amp; Galettes</div>
+    <h1>Alérgenos</h1>
+    <div class="rule"></div>
+    <p class="lead">Si tienes alguna alergia o intolerancia, consulta con nosotros antes de pedir.</p>
+  </header>
+
+  <ol>
+    <li><span class="num">1</span><div class="name">Cereales con gluten<div class="sub">Trigo</div></div><div class="where">Masa de crepe</div></li>
+    <li><span class="num">3</span><div class="name">Huevos</div><div class="where">Masa de crepe, masa de galette y huevo a la plancha</div></li>
+    <li><span class="num">4</span><div class="name">Pescado</div><div class="where">Salmón</div></li>
+    <li><span class="num">6</span><div class="name">Soja</div><div class="where">Nutella (lecitina de soja)</div></li>
+    <li><span class="num">7</span><div class="name">Leche y derivados</div><div class="where">Masa de crepe, salsa casera de ciruela y tomillo (mantequilla), cheddar, queso de cabra, sour cream, Nutella y salsa curry-mango</div></li>
+    <li><span class="num">8</span><div class="name">Frutos de cáscara<div class="sub">Avellanas</div></div><div class="where">Nutella</div></li>
+    <li><span class="num">10</span><div class="name">Mostaza</div><div class="where">Salsa de miel y mostaza y salsa curry-mango</div></li>
+  </ol>
+
+  <div class="note tint"><strong>Galette de trigo sarraceno.</strong> El trigo sarraceno (alforfón) no es un cereal con gluten. La masa de galette sí contiene huevo.</div>
+  <div class="note"><strong>Consúltanos.</strong> Sobre el jamón ibérico y la salsa de higos, pregunta a nuestro personal.</div>
+
+  <footer>Información elaborada según las recetas y las etiquetas de los productos. Puede existir contaminación cruzada y trazas de otros alérgenos durante la preparación y el servicio.</footer>
+</main>
+</body>
+</html>
